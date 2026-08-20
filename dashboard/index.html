@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORA — E-Commerce Business Intelligence & Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Chart.js CDN for interactive visual graphs -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- HEADER NAVBAR -->
+  <header class="header">
+    <div class="brand">
+      <div class="brand-logo">N</div>
+      <div class="brand-title">
+        <h1>NEXORA ANALYTICS</h1>
+        <p>Enterprise E-Commerce Intelligence</p>
+      </div>
+    </div>
+
+    <nav class="nav-tabs">
+      <button class="tab-btn active" onclick="switchPage('page-overview')">Executive Overview</button>
+      <button class="tab-btn" onclick="switchPage('page-sales')">Sales & Products</button>
+      <button class="tab-btn" onclick="switchPage('page-customers')">Customer Intelligence</button>
+      <button class="tab-btn" onclick="switchPage('page-churn')">Churn & Risk ML</button>
+      <button class="tab-btn" onclick="switchPage('page-marketing')">Marketing Performance</button>
+      <button class="tab-btn" onclick="switchPage('page-action')">Management Action Center</button>
+    </nav>
+  </header>
+
+  <!-- GLOBAL FILTER BAR -->
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label>Date Range</label>
+      <select class="filter-select" id="filter-date">
+        <option value="all">Full Date Range (2024-2025)</option>
+        <option value="2025">Year 2025</option>
+        <option value="2024">Year 2024</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Region</label>
+      <select class="filter-select" id="filter-region">
+        <option value="all">All Regions</option>
+        <option value="East">East</option>
+        <option value="West">West</option>
+        <option value="South">South</option>
+        <option value="Central">Central</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Category</label>
+      <select class="filter-select" id="filter-category">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Apparel">Apparel</option>
+        <option value="Home & Kitchen">Home & Kitchen</option>
+        <option value="Beauty & Care">Beauty & Care</option>
+        <option value="Sports & Outdoors">Sports & Outdoors</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Channel</label>
+      <select class="filter-select" id="filter-channel">
+        <option value="all">All Acquisition Channels</option>
+        <option value="Organic Search">Organic Search</option>
+        <option value="Google Ads">Google Ads</option>
+        <option value="Social Media">Social Media</option>
+        <option value="Email">Email</option>
+        <option value="Referral">Referral</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="main-container">
+
+    <!-- PAGE 1: EXECUTIVE OVERVIEW -->
+    <div id="page-overview" class="page active">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Gross Revenue</span>
+          <span class="kpi-value" id="kpi-revenue">$6,482,910</span>
+          <span class="kpi-subtext positive">▲ +14.8% MoM Growth</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Gross Profit</span>
+          <span class="kpi-value" id="kpi-profit">$2,845,120</span>
+          <span class="kpi-subtext positive">▲ 43.8% Profit Margin</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Total Orders</span>
+          <span class="kpi-value" id="kpi-orders">30,000</span>
+          <span class="kpi-subtext positive">▲ 81,160 Order Items</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Total Customers</span>
+          <span class="kpi-value" id="kpi-customers">5,500</span>
+          <span class="kpi-subtext info">● 42.5% Repeat Rate</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Average Order Value</span>
+          <span class="kpi-value" id="kpi-aov">$216.10</span>
+          <span class="kpi-subtext positive">▲ +3.2% vs Benchmark</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Customer Churn Rate</span>
+          <span class="kpi-value" id="kpi-churn">24.2%</span>
+          <span class="kpi-subtext negative">▼ At-Risk: 1,330 Users</span>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Monthly Revenue & Profit Trend ($)</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-monthly-trend"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Revenue Share by Category</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-category-share"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 2: SALES & PRODUCTS -->
+    <div id="page-sales" class="page">
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Top 10 SKUs by Revenue</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-top-skus"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">2x2 Product Profitability Matrix</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-matrix-scatter"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>Product Category & Profitability Summary</h3>
+        <table id="table-category-summary">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Units Sold</th>
+              <th>Gross Revenue</th>
+              <th>Gross Profit</th>
+              <th>Margin %</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-category">
+            <!-- Dynamically populated -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PAGE 3: CUSTOMER INTELLIGENCE -->
+    <div id="page-customers" class="page">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Champions (VIPs)</span>
+          <span class="kpi-value">428</span>
+          <span class="kpi-subtext positive">31.4% Revenue Contribution</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Loyal Customers</span>
+          <span class="kpi-value">1,120</span>
+          <span class="kpi-subtext positive">38.2% Revenue Contribution</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">At-Risk Segment</span>
+          <span class="kpi-value">845</span>
+          <span class="kpi-subtext negative">Needs Re-engagement</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Avg Customer LTV</span>
+          <span class="kpi-value">$1,178.71</span>
+          <span class="kpi-subtext info">Predictive 3-Yr Value</span>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">RFM Customer Segment Distribution</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-rfm-segments"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Predictive CLV Tier Distribution</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-clv-tiers"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 4: CHURN & RISK ML -->
+    <div id="page-churn" class="page">
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Best ML Model</span>
+          <span class="kpi-value">Gradient Boosting</span>
+          <span class="kpi-subtext positive">ROC-AUC: 0.884</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Prediction Precision</span>
+          <span class="kpi-value">84.2%</span>
+          <span class="kpi-subtext info">Low False Positive Rate</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Prediction Recall</span>
+          <span class="kpi-value">86.5%</span>
+          <span class="kpi-subtext positive">High Churn Detection Rate</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">High Risk Customers</span>
+          <span class="kpi-value">612</span>
+          <span class="kpi-subtext negative">Action Required</span>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <h3>High-Value / High-Risk Churn Alert List</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Customer ID</th>
+              <th>Name</th>
+              <th>RFM Segment</th>
+              <th>Days Inactive</th>
+              <th>Past Revenue</th>
+              <th>Churn Probability</th>
+              <th>Risk Level</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-high-risk">
+            <!-- Dynamically populated -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PAGE 5: MARKETING PERFORMANCE -->
+    <div id="page-marketing" class="page">
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Channel Spend vs ROAS</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-marketing-roas"></canvas>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Customer Acquisition Cost (CAC) by Channel</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="chart-marketing-cac"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 6: MANAGEMENT ACTION CENTER -->
+    <div id="page-action" class="page">
+      <div class="action-grid">
+        <div class="action-card problem">
+          <div class="action-title">1. Profit Bleed in Heavy Discounts (>20%)</div>
+          <div class="action-body">
+            Heavy discounts erode profit margins by 18.5% while failing to significantly improve 90-day repeat purchase retention compared to standard 10% promotions.
+          </div>
+          <div class="action-meta">Finding → Impact: -$142,000 margin loss → Action: Cap discounts at 15%.</div>
+        </div>
+
+        <div class="action-card problem">
+          <div class="action-title">2. Churn Surge in Social Media Acquisition</div>
+          <div class="action-body">
+            Customers acquired via Social Media campaigns show a 34.2% 90-day churn rate compared to only 14.8% for Email & Organic Search channels.
+          </div>
+          <div class="action-meta">Finding → Impact: High CAC waste → Action: Shift 20% budget to Search & Email.</div>
+        </div>
+
+        <div class="action-card opportunity">
+          <div class="action-title">3. VIP "Cannot Lose Them" Win-Back Opportunity</div>
+          <div class="action-body">
+            845 high-value customers with >$800 historical spend have reached 60+ days of inactivity, representing $680,000 in potential re-engagement revenue.
+          </div>
+          <div class="action-meta">Finding → Impact: High ROI → Action: Launch personalized VIP win-back email campaign.</div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

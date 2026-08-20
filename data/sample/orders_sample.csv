@@ -1,0 +1,401 @@
+order_id,customer_id,order_date,payment_method,shipping_method,region,sales_channel,order_status
+ORD-000001,CUST-02975,2025-02-16,Debit Card,Standard,South,Marketplace,Completed
+ORD-000002,CUST-03277,2025-08-05,Credit Card,Overnight,South,Marketplace,Completed
+ORD-000003,CUST-00274,2025-12-19,Apple Pay,Overnight,Central,Mobile App,Completed
+ORD-000004,CUST-03572,2025-11-18,PayPal,Overnight,East,Direct Web,Completed
+ORD-000005,CUST-03746,2025-07-01,PayPal,Express,East,Direct Web,Completed
+ORD-000006,CUST-02861,2025-11-23,Credit Card,Standard,East,Marketplace,Completed
+ORD-000007,CUST-05277,2024-11-27,Credit Card,Standard,East,Mobile App,Completed
+ORD-000008,CUST-04818,2025-12-20,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000009,CUST-03709,2025-12-25,PayPal,Standard,South,Direct Web,Completed
+ORD-000010,CUST-02173,2025-12-18,Debit Card,Standard,South,Marketplace,Completed
+ORD-000011,CUST-03892,2025-04-20,Credit Card,Express,West,Marketplace,Returned
+ORD-000012,CUST-04989,2025-03-13,Apple Pay,Standard,West,Mobile App,Completed
+ORD-000013,CUST-02541,2025-11-22,Credit Card,Overnight,South,Direct Web,Returned
+ORD-000014,CUST-00772,2025-03-22,PayPal,Express,West,Marketplace,Returned
+ORD-000015,CUST-04572,2025-04-09,Apple Pay,Express,West,Direct Web,Completed
+ORD-000016,CUST-01435,2025-02-05,Credit Card,Express,East,Marketplace,Completed
+ORD-000017,CUST-02279,2025-10-14,Debit Card,Overnight,South,Marketplace,Completed
+ORD-000018,CUST-04391,2025-12-21,Credit Card,Express,West,Mobile App,Completed
+ORD-000019,CUST-03375,2025-07-27,Debit Card,Standard,South,Marketplace,Completed
+ORD-000020,CUST-05080,2025-12-04,Debit Card,Standard,East,Marketplace,Completed
+ORD-000021,CUST-03171,2025-12-05,Apple Pay,Overnight,East,Direct Web,Completed
+ORD-000022,CUST-05080,2025-11-26,Credit Card,Express,East,Mobile App,Completed
+ORD-000023,CUST-01995,2025-09-10,Apple Pay,Express,Central,Marketplace,Cancelled
+ORD-000024,CUST-00233,2025-07-29,Debit Card,Overnight,South,Direct Web,Completed
+ORD-000025,CUST-02220,2024-11-24,PayPal,Overnight,East,Mobile App,Completed
+ORD-000026,CUST-00137,2025-06-11,Credit Card,Standard,Central,Direct Web,Completed
+ORD-000027,CUST-03634,2025-12-07,Debit Card,Standard,West,Mobile App,Completed
+ORD-000028,CUST-05448,2025-07-30,Apple Pay,Overnight,West,Direct Web,Cancelled
+ORD-000029,CUST-03322,2025-12-15,PayPal,Express,East,Marketplace,Completed
+ORD-000030,CUST-00870,2025-09-25,Apple Pay,Express,East,Marketplace,Completed
+ORD-000031,CUST-04184,2025-09-22,Apple Pay,Standard,West,Marketplace,Completed
+ORD-000032,CUST-04749,2025-10-14,Credit Card,Standard,South,Marketplace,Completed
+ORD-000033,CUST-00195,2024-11-12,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000034,CUST-00262,2025-02-28,Debit Card,Overnight,Central,Direct Web,Completed
+ORD-000035,CUST-02841,2025-03-01,PayPal,Overnight,South,Direct Web,Completed
+ORD-000036,CUST-01396,2025-12-15,Debit Card,Express,Central,Mobile App,Completed
+ORD-000037,CUST-01994,2025-09-07,Debit Card,Overnight,South,Mobile App,Completed
+ORD-000038,CUST-01606,2025-04-28,Credit Card,Standard,South,Mobile App,Completed
+ORD-000039,CUST-02229,2025-06-10,Apple Pay,Express,South,Marketplace,Completed
+ORD-000040,CUST-00687,2025-10-19,PayPal,Express,South,Marketplace,Completed
+ORD-000041,CUST-05478,2025-10-23,Debit Card,Overnight,West,Mobile App,Completed
+ORD-000042,CUST-02067,2025-11-16,PayPal,Express,West,Mobile App,Completed
+ORD-000043,CUST-03968,2025-07-08,PayPal,Express,West,Marketplace,Completed
+ORD-000044,CUST-04981,2025-06-11,Debit Card,Standard,South,Direct Web,Completed
+ORD-000045,CUST-02483,2025-12-02,PayPal,Express,East,Marketplace,Completed
+ORD-000046,CUST-05230,2025-11-22,Credit Card,Express,South,Mobile App,Completed
+ORD-000047,CUST-00231,2025-10-01,Credit Card,Overnight,South,Marketplace,Completed
+ORD-000048,CUST-02601,2025-04-27,Credit Card,Express,South,Marketplace,Returned
+ORD-000049,CUST-03888,2025-10-15,PayPal,Express,West,Marketplace,Returned
+ORD-000050,CUST-04032,2025-12-28,Debit Card,Standard,West,Direct Web,Completed
+ORD-000051,CUST-01430,2025-12-12,Debit Card,Express,East,Direct Web,Completed
+ORD-000052,CUST-04258,2025-11-07,Debit Card,Express,South,Mobile App,Completed
+ORD-000053,CUST-04053,2025-03-17,Credit Card,Express,South,Mobile App,Completed
+ORD-000054,CUST-04342,2025-06-29,Debit Card,Express,West,Direct Web,Completed
+ORD-000055,CUST-01559,2025-10-11,Debit Card,Overnight,South,Direct Web,Completed
+ORD-000056,CUST-03573,2024-08-23,Credit Card,Express,South,Marketplace,Completed
+ORD-000057,CUST-00183,2025-01-29,Debit Card,Standard,South,Direct Web,Completed
+ORD-000058,CUST-03136,2025-12-08,Apple Pay,Overnight,Central,Mobile App,Completed
+ORD-000059,CUST-05104,2025-03-17,PayPal,Express,South,Direct Web,Completed
+ORD-000060,CUST-04177,2025-11-11,Debit Card,Express,East,Mobile App,Cancelled
+ORD-000061,CUST-04118,2024-10-20,Debit Card,Overnight,West,Direct Web,Completed
+ORD-000062,CUST-02010,2025-05-13,Apple Pay,Standard,West,Mobile App,Completed
+ORD-000063,CUST-00099,2025-09-14,Debit Card,Standard,West,Direct Web,Cancelled
+ORD-000064,CUST-04601,2025-09-23,Debit Card,Express,South,Mobile App,Completed
+ORD-000065,CUST-02471,2025-12-11,Credit Card,Overnight,West,Marketplace,Completed
+ORD-000066,CUST-04286,2024-10-18,Apple Pay,Standard,West,Mobile App,Completed
+ORD-000067,CUST-01729,2025-11-06,Credit Card,Express,South,Direct Web,Completed
+ORD-000068,CUST-03113,2025-09-11,Apple Pay,Overnight,West,Marketplace,Cancelled
+ORD-000069,CUST-01656,2025-12-04,Credit Card,Standard,South,Marketplace,Completed
+ORD-000070,CUST-03826,2025-12-30,Debit Card,Express,South,Mobile App,Completed
+ORD-000071,CUST-04258,2025-12-27,Credit Card,Express,South,Marketplace,Completed
+ORD-000072,CUST-01122,2025-11-27,Apple Pay,Standard,South,Mobile App,Completed
+ORD-000073,CUST-00114,2025-11-03,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000074,CUST-02596,2024-11-25,PayPal,Overnight,West,Mobile App,Completed
+ORD-000075,CUST-04759,2025-11-24,PayPal,Standard,West,Marketplace,Completed
+ORD-000076,CUST-00127,2025-04-14,Credit Card,Standard,Central,Marketplace,Completed
+ORD-000077,CUST-01990,2025-04-14,Debit Card,Express,West,Mobile App,Completed
+ORD-000078,CUST-04575,2024-11-16,PayPal,Overnight,East,Direct Web,Completed
+ORD-000079,CUST-05168,2024-11-01,Debit Card,Standard,West,Marketplace,Completed
+ORD-000080,CUST-03681,2025-06-29,Apple Pay,Standard,East,Marketplace,Completed
+ORD-000081,CUST-01323,2024-12-05,Credit Card,Express,South,Mobile App,Completed
+ORD-000082,CUST-04595,2025-12-07,Debit Card,Express,West,Direct Web,Completed
+ORD-000083,CUST-01754,2025-02-09,PayPal,Express,South,Direct Web,Completed
+ORD-000084,CUST-00320,2024-12-10,Credit Card,Standard,South,Marketplace,Completed
+ORD-000085,CUST-02691,2024-05-23,PayPal,Standard,West,Marketplace,Completed
+ORD-000086,CUST-04646,2025-12-05,Apple Pay,Overnight,West,Mobile App,Completed
+ORD-000087,CUST-05172,2025-07-22,Debit Card,Standard,Central,Direct Web,Completed
+ORD-000088,CUST-05155,2025-04-14,PayPal,Standard,Central,Mobile App,Completed
+ORD-000089,CUST-03331,2025-12-29,Apple Pay,Standard,South,Marketplace,Completed
+ORD-000090,CUST-03576,2024-07-28,Apple Pay,Express,Central,Direct Web,Completed
+ORD-000091,CUST-03999,2025-12-13,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000092,CUST-04369,2025-10-01,Apple Pay,Overnight,South,Marketplace,Completed
+ORD-000093,CUST-03712,2025-12-30,Credit Card,Standard,West,Direct Web,Completed
+ORD-000094,CUST-00470,2025-11-28,PayPal,Overnight,East,Mobile App,Completed
+ORD-000095,CUST-01498,2025-06-05,Debit Card,Overnight,West,Direct Web,Completed
+ORD-000096,CUST-03371,2025-08-16,Debit Card,Express,Central,Mobile App,Completed
+ORD-000097,CUST-01060,2025-10-17,Debit Card,Express,South,Direct Web,Completed
+ORD-000098,CUST-00665,2025-02-14,Debit Card,Overnight,West,Direct Web,Completed
+ORD-000099,CUST-04599,2024-12-03,Debit Card,Express,West,Mobile App,Completed
+ORD-000100,CUST-02714,2025-12-25,Credit Card,Standard,South,Marketplace,Completed
+ORD-000101,CUST-01196,2025-04-16,Apple Pay,Express,Central,Marketplace,Completed
+ORD-000102,CUST-03366,2025-11-23,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000103,CUST-04963,2025-12-04,Apple Pay,Standard,South,Mobile App,Completed
+ORD-000104,CUST-04297,2025-02-09,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000105,CUST-00151,2025-10-19,Credit Card,Express,East,Mobile App,Completed
+ORD-000106,CUST-00737,2025-07-26,Debit Card,Express,South,Mobile App,Completed
+ORD-000107,CUST-03672,2025-03-05,Credit Card,Overnight,South,Mobile App,Completed
+ORD-000108,CUST-04601,2025-08-08,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000109,CUST-02377,2025-11-23,PayPal,Express,South,Marketplace,Completed
+ORD-000110,CUST-02356,2025-04-04,PayPal,Standard,South,Direct Web,Completed
+ORD-000111,CUST-00331,2025-02-04,PayPal,Standard,South,Mobile App,Cancelled
+ORD-000112,CUST-04253,2025-12-03,PayPal,Express,South,Mobile App,Cancelled
+ORD-000113,CUST-02262,2025-11-02,Credit Card,Standard,West,Mobile App,Completed
+ORD-000114,CUST-03892,2025-12-22,Credit Card,Express,West,Mobile App,Returned
+ORD-000115,CUST-01393,2025-09-16,Credit Card,Express,South,Marketplace,Completed
+ORD-000116,CUST-04371,2025-11-04,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000117,CUST-00581,2025-09-24,Credit Card,Standard,South,Marketplace,Completed
+ORD-000118,CUST-00969,2025-05-31,PayPal,Standard,West,Direct Web,Completed
+ORD-000119,CUST-02959,2025-12-21,Credit Card,Overnight,West,Marketplace,Completed
+ORD-000120,CUST-02555,2025-01-20,PayPal,Express,South,Marketplace,Returned
+ORD-000121,CUST-01213,2025-12-08,Credit Card,Express,West,Marketplace,Cancelled
+ORD-000122,CUST-00885,2025-02-21,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000123,CUST-00970,2025-11-07,Apple Pay,Express,West,Direct Web,Completed
+ORD-000124,CUST-02620,2025-10-28,Debit Card,Overnight,South,Direct Web,Completed
+ORD-000125,CUST-01952,2025-11-26,PayPal,Express,East,Direct Web,Completed
+ORD-000126,CUST-03067,2025-11-30,Debit Card,Overnight,Central,Mobile App,Completed
+ORD-000127,CUST-04943,2025-12-02,PayPal,Standard,South,Direct Web,Completed
+ORD-000128,CUST-01754,2025-12-13,Credit Card,Overnight,South,Direct Web,Completed
+ORD-000129,CUST-00151,2025-10-17,PayPal,Overnight,East,Marketplace,Completed
+ORD-000130,CUST-04935,2025-09-28,Debit Card,Express,Central,Marketplace,Completed
+ORD-000131,CUST-01435,2025-06-03,Debit Card,Standard,East,Direct Web,Completed
+ORD-000132,CUST-03403,2025-02-05,Credit Card,Overnight,South,Direct Web,Completed
+ORD-000133,CUST-04017,2025-12-15,Debit Card,Overnight,South,Direct Web,Cancelled
+ORD-000134,CUST-03731,2025-06-21,PayPal,Overnight,East,Marketplace,Completed
+ORD-000135,CUST-05125,2025-05-28,Apple Pay,Standard,South,Mobile App,Completed
+ORD-000136,CUST-00776,2025-08-19,Debit Card,Overnight,West,Mobile App,Completed
+ORD-000137,CUST-03113,2025-08-30,Apple Pay,Express,West,Mobile App,Completed
+ORD-000138,CUST-00728,2024-11-14,Apple Pay,Express,South,Mobile App,Returned
+ORD-000139,CUST-01487,2025-05-10,Credit Card,Overnight,South,Direct Web,Completed
+ORD-000140,CUST-04494,2025-11-10,Debit Card,Standard,South,Marketplace,Completed
+ORD-000141,CUST-01363,2025-05-22,Credit Card,Standard,West,Mobile App,Returned
+ORD-000142,CUST-05308,2025-05-31,Apple Pay,Overnight,East,Direct Web,Completed
+ORD-000143,CUST-04850,2025-06-27,Debit Card,Overnight,East,Marketplace,Completed
+ORD-000144,CUST-05196,2025-10-05,Apple Pay,Express,South,Mobile App,Completed
+ORD-000145,CUST-02427,2025-11-07,PayPal,Standard,South,Direct Web,Completed
+ORD-000146,CUST-03256,2025-02-12,Credit Card,Express,South,Direct Web,Completed
+ORD-000147,CUST-03067,2025-12-01,PayPal,Standard,Central,Mobile App,Cancelled
+ORD-000148,CUST-00241,2025-03-04,Apple Pay,Express,South,Direct Web,Completed
+ORD-000149,CUST-02527,2025-06-12,Apple Pay,Overnight,West,Direct Web,Completed
+ORD-000150,CUST-03690,2024-07-23,Apple Pay,Standard,South,Marketplace,Returned
+ORD-000151,CUST-02379,2025-06-02,Credit Card,Express,Central,Direct Web,Completed
+ORD-000152,CUST-03043,2025-08-19,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000153,CUST-00137,2025-05-22,Credit Card,Standard,Central,Marketplace,Completed
+ORD-000154,CUST-05237,2025-04-16,PayPal,Overnight,West,Direct Web,Completed
+ORD-000155,CUST-03922,2025-03-22,PayPal,Standard,South,Mobile App,Completed
+ORD-000156,CUST-00560,2025-01-26,Apple Pay,Express,South,Direct Web,Completed
+ORD-000157,CUST-02572,2025-12-25,Debit Card,Overnight,Central,Marketplace,Completed
+ORD-000158,CUST-05182,2025-09-29,Credit Card,Express,West,Direct Web,Completed
+ORD-000159,CUST-03341,2025-01-21,PayPal,Express,West,Mobile App,Completed
+ORD-000160,CUST-01908,2025-12-21,PayPal,Overnight,South,Direct Web,Completed
+ORD-000161,CUST-03346,2025-09-06,PayPal,Express,South,Marketplace,Completed
+ORD-000162,CUST-01219,2025-05-29,Debit Card,Overnight,West,Direct Web,Completed
+ORD-000163,CUST-05182,2024-11-27,Credit Card,Overnight,West,Mobile App,Returned
+ORD-000164,CUST-02437,2024-05-24,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000165,CUST-04601,2025-06-10,Apple Pay,Overnight,South,Mobile App,Returned
+ORD-000166,CUST-04589,2024-11-07,Credit Card,Standard,West,Marketplace,Returned
+ORD-000167,CUST-04881,2025-11-13,Apple Pay,Standard,West,Mobile App,Completed
+ORD-000168,CUST-00856,2025-04-13,Debit Card,Standard,West,Marketplace,Completed
+ORD-000169,CUST-01672,2025-08-04,Credit Card,Overnight,South,Marketplace,Returned
+ORD-000170,CUST-04739,2024-12-17,PayPal,Standard,South,Direct Web,Completed
+ORD-000171,CUST-02176,2024-11-13,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000172,CUST-02079,2025-11-11,Credit Card,Overnight,South,Mobile App,Completed
+ORD-000173,CUST-01962,2025-12-15,Debit Card,Overnight,West,Marketplace,Completed
+ORD-000174,CUST-05193,2024-07-24,Credit Card,Express,West,Direct Web,Completed
+ORD-000175,CUST-00921,2025-12-04,Apple Pay,Standard,South,Direct Web,Returned
+ORD-000176,CUST-02132,2025-08-26,Debit Card,Standard,East,Marketplace,Cancelled
+ORD-000177,CUST-01440,2025-04-08,Debit Card,Overnight,South,Marketplace,Completed
+ORD-000178,CUST-04394,2024-09-23,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000179,CUST-00580,2025-12-21,Debit Card,Overnight,East,Direct Web,Completed
+ORD-000180,CUST-04159,2025-04-30,Apple Pay,Express,South,Mobile App,Completed
+ORD-000181,CUST-04264,2025-11-02,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000182,CUST-04208,2025-03-10,Credit Card,Express,West,Direct Web,Completed
+ORD-000183,CUST-01279,2025-11-08,Apple Pay,Standard,East,Mobile App,Completed
+ORD-000184,CUST-02299,2025-12-27,Credit Card,Overnight,South,Direct Web,Returned
+ORD-000185,CUST-01862,2025-12-08,Credit Card,Overnight,West,Mobile App,Completed
+ORD-000186,CUST-05126,2025-06-23,Credit Card,Overnight,South,Mobile App,Completed
+ORD-000187,CUST-04387,2025-11-01,Debit Card,Express,South,Direct Web,Completed
+ORD-000188,CUST-05060,2025-04-23,PayPal,Standard,Central,Mobile App,Cancelled
+ORD-000189,CUST-04110,2024-12-28,Debit Card,Overnight,South,Mobile App,Completed
+ORD-000190,CUST-01201,2024-08-25,PayPal,Express,South,Mobile App,Completed
+ORD-000191,CUST-02327,2025-09-25,Apple Pay,Standard,West,Marketplace,Completed
+ORD-000192,CUST-03362,2025-07-30,Debit Card,Express,West,Direct Web,Completed
+ORD-000193,CUST-01492,2025-05-02,Credit Card,Standard,West,Mobile App,Completed
+ORD-000194,CUST-00248,2025-12-11,Apple Pay,Express,South,Marketplace,Completed
+ORD-000195,CUST-05450,2025-03-22,Apple Pay,Overnight,West,Direct Web,Completed
+ORD-000196,CUST-00069,2025-05-26,PayPal,Standard,South,Direct Web,Completed
+ORD-000197,CUST-03624,2025-04-25,Credit Card,Express,South,Direct Web,Completed
+ORD-000198,CUST-04339,2025-05-16,PayPal,Standard,West,Mobile App,Completed
+ORD-000199,CUST-04245,2025-11-04,Debit Card,Express,Central,Mobile App,Completed
+ORD-000200,CUST-01726,2025-04-03,Debit Card,Standard,South,Direct Web,Completed
+ORD-000201,CUST-00767,2025-11-01,Credit Card,Overnight,South,Mobile App,Completed
+ORD-000202,CUST-04857,2025-07-21,PayPal,Express,West,Marketplace,Completed
+ORD-000203,CUST-04623,2025-06-08,Apple Pay,Overnight,South,Marketplace,Completed
+ORD-000204,CUST-00995,2025-10-12,PayPal,Standard,East,Direct Web,Returned
+ORD-000205,CUST-02826,2025-09-27,PayPal,Overnight,South,Direct Web,Completed
+ORD-000206,CUST-00618,2024-12-27,PayPal,Express,South,Mobile App,Completed
+ORD-000207,CUST-00374,2025-04-12,PayPal,Overnight,South,Mobile App,Completed
+ORD-000208,CUST-02279,2025-02-26,PayPal,Standard,South,Mobile App,Completed
+ORD-000209,CUST-05084,2024-12-09,Debit Card,Express,Central,Direct Web,Completed
+ORD-000210,CUST-04203,2025-11-10,Debit Card,Express,South,Direct Web,Completed
+ORD-000211,CUST-03892,2025-06-21,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000212,CUST-05163,2025-06-20,Credit Card,Overnight,South,Marketplace,Completed
+ORD-000213,CUST-04573,2025-08-28,Credit Card,Standard,South,Direct Web,Completed
+ORD-000214,CUST-00529,2025-09-14,Credit Card,Express,West,Mobile App,Completed
+ORD-000215,CUST-00053,2025-02-04,Debit Card,Express,South,Marketplace,Completed
+ORD-000216,CUST-00997,2025-07-29,Credit Card,Express,South,Marketplace,Completed
+ORD-000217,CUST-05386,2025-02-27,Apple Pay,Overnight,West,Mobile App,Completed
+ORD-000218,CUST-04498,2025-04-23,Debit Card,Overnight,South,Marketplace,Completed
+ORD-000219,CUST-02758,2025-12-08,Credit Card,Standard,South,Mobile App,Completed
+ORD-000220,CUST-04892,2025-11-18,PayPal,Express,East,Marketplace,Returned
+ORD-000221,CUST-01578,2025-08-19,Apple Pay,Standard,East,Mobile App,Completed
+ORD-000222,CUST-01168,2025-10-13,Apple Pay,Express,South,Marketplace,Completed
+ORD-000223,CUST-02684,2025-12-12,PayPal,Overnight,South,Marketplace,Completed
+ORD-000224,CUST-04936,2024-12-19,Debit Card,Standard,South,Direct Web,Completed
+ORD-000225,CUST-00095,2025-12-01,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000226,CUST-00902,2025-11-02,Debit Card,Overnight,Central,Marketplace,Completed
+ORD-000227,CUST-00152,2025-07-26,PayPal,Overnight,East,Mobile App,Completed
+ORD-000228,CUST-05431,2024-06-25,Debit Card,Standard,South,Marketplace,Completed
+ORD-000229,CUST-02318,2025-06-29,Credit Card,Standard,East,Mobile App,Completed
+ORD-000230,CUST-04982,2025-11-23,PayPal,Standard,West,Mobile App,Completed
+ORD-000231,CUST-01249,2025-03-15,Apple Pay,Standard,Central,Marketplace,Completed
+ORD-000232,CUST-03498,2025-09-06,PayPal,Standard,West,Mobile App,Completed
+ORD-000233,CUST-03719,2024-07-16,Apple Pay,Express,West,Mobile App,Completed
+ORD-000234,CUST-00695,2025-11-28,Debit Card,Overnight,Central,Marketplace,Completed
+ORD-000235,CUST-01094,2025-12-08,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000236,CUST-00304,2024-07-31,PayPal,Overnight,West,Marketplace,Completed
+ORD-000237,CUST-05493,2024-12-14,PayPal,Overnight,South,Marketplace,Cancelled
+ORD-000238,CUST-03892,2025-05-31,Debit Card,Standard,West,Marketplace,Completed
+ORD-000239,CUST-03388,2025-08-21,PayPal,Overnight,West,Direct Web,Completed
+ORD-000240,CUST-01680,2025-11-03,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000241,CUST-03347,2025-06-14,Apple Pay,Standard,West,Mobile App,Completed
+ORD-000242,CUST-03083,2025-10-07,Apple Pay,Standard,Central,Mobile App,Completed
+ORD-000243,CUST-00860,2025-03-14,Debit Card,Standard,South,Marketplace,Completed
+ORD-000244,CUST-01838,2024-12-04,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000245,CUST-04226,2025-02-07,PayPal,Express,West,Mobile App,Completed
+ORD-000246,CUST-05154,2024-09-25,Apple Pay,Overnight,South,Marketplace,Returned
+ORD-000247,CUST-02279,2025-11-08,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000248,CUST-03029,2025-06-25,Credit Card,Overnight,South,Direct Web,Completed
+ORD-000249,CUST-00282,2025-10-02,Apple Pay,Overnight,East,Marketplace,Completed
+ORD-000250,CUST-01418,2025-12-31,Debit Card,Standard,West,Direct Web,Returned
+ORD-000251,CUST-01653,2025-12-02,PayPal,Standard,South,Marketplace,Returned
+ORD-000252,CUST-03746,2025-06-26,PayPal,Express,East,Mobile App,Returned
+ORD-000253,CUST-03015,2025-12-18,Apple Pay,Overnight,West,Direct Web,Completed
+ORD-000254,CUST-04867,2024-06-07,PayPal,Overnight,South,Direct Web,Completed
+ORD-000255,CUST-01818,2025-02-26,Debit Card,Express,South,Direct Web,Completed
+ORD-000256,CUST-00241,2025-10-10,Credit Card,Overnight,South,Marketplace,Completed
+ORD-000257,CUST-04716,2025-07-08,Debit Card,Overnight,Central,Direct Web,Completed
+ORD-000258,CUST-04088,2025-11-27,Credit Card,Overnight,West,Direct Web,Completed
+ORD-000259,CUST-02043,2024-07-16,Debit Card,Overnight,West,Mobile App,Completed
+ORD-000260,CUST-03926,2025-11-10,Debit Card,Overnight,South,Mobile App,Completed
+ORD-000261,CUST-03811,2025-04-23,Credit Card,Express,West,Mobile App,Completed
+ORD-000262,CUST-01123,2024-03-16,Apple Pay,Overnight,South,Marketplace,Completed
+ORD-000263,CUST-03140,2025-12-08,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000264,CUST-00581,2025-11-28,Apple Pay,Express,South,Marketplace,Completed
+ORD-000265,CUST-03072,2025-11-12,Credit Card,Standard,Central,Mobile App,Cancelled
+ORD-000266,CUST-05336,2025-04-24,PayPal,Express,West,Marketplace,Completed
+ORD-000267,CUST-04961,2025-04-19,Apple Pay,Overnight,West,Mobile App,Completed
+ORD-000268,CUST-02134,2025-11-22,PayPal,Express,West,Mobile App,Completed
+ORD-000269,CUST-04986,2025-03-12,PayPal,Overnight,West,Mobile App,Completed
+ORD-000270,CUST-03294,2025-11-08,Debit Card,Express,South,Marketplace,Completed
+ORD-000271,CUST-04580,2024-10-29,Apple Pay,Express,West,Direct Web,Returned
+ORD-000272,CUST-04459,2025-04-28,Credit Card,Express,West,Direct Web,Completed
+ORD-000273,CUST-02485,2025-09-03,Credit Card,Overnight,West,Mobile App,Completed
+ORD-000274,CUST-02841,2025-12-11,Debit Card,Overnight,South,Marketplace,Cancelled
+ORD-000275,CUST-03042,2025-12-15,PayPal,Express,West,Mobile App,Completed
+ORD-000276,CUST-00932,2025-11-06,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000277,CUST-04473,2025-09-08,Credit Card,Express,West,Direct Web,Completed
+ORD-000278,CUST-03369,2025-06-08,PayPal,Overnight,Central,Mobile App,Completed
+ORD-000279,CUST-04749,2025-10-22,Debit Card,Express,South,Mobile App,Completed
+ORD-000280,CUST-00632,2025-12-07,Debit Card,Standard,South,Direct Web,Completed
+ORD-000281,CUST-02265,2024-11-14,Credit Card,Standard,South,Direct Web,Completed
+ORD-000282,CUST-04796,2025-09-11,PayPal,Standard,South,Mobile App,Completed
+ORD-000283,CUST-04444,2024-11-28,PayPal,Overnight,East,Marketplace,Completed
+ORD-000284,CUST-00033,2025-06-13,Debit Card,Overnight,West,Direct Web,Returned
+ORD-000285,CUST-00529,2025-11-01,Credit Card,Standard,West,Mobile App,Completed
+ORD-000286,CUST-01453,2025-03-16,Credit Card,Standard,South,Direct Web,Completed
+ORD-000287,CUST-00461,2025-07-05,Apple Pay,Overnight,East,Direct Web,Completed
+ORD-000288,CUST-04315,2024-12-06,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000289,CUST-03601,2025-12-03,Apple Pay,Express,Central,Mobile App,Completed
+ORD-000290,CUST-03775,2025-11-01,PayPal,Express,East,Direct Web,Returned
+ORD-000291,CUST-00568,2025-05-14,Credit Card,Standard,South,Direct Web,Cancelled
+ORD-000292,CUST-04926,2025-08-15,Debit Card,Overnight,West,Direct Web,Completed
+ORD-000293,CUST-03563,2025-11-18,Credit Card,Overnight,Central,Mobile App,Completed
+ORD-000294,CUST-02265,2024-06-25,PayPal,Overnight,South,Marketplace,Completed
+ORD-000295,CUST-04332,2025-11-26,Apple Pay,Overnight,South,Marketplace,Cancelled
+ORD-000296,CUST-02613,2025-12-19,Credit Card,Standard,South,Mobile App,Completed
+ORD-000297,CUST-01806,2024-12-23,Debit Card,Express,South,Direct Web,Completed
+ORD-000298,CUST-04807,2025-12-01,PayPal,Express,South,Mobile App,Completed
+ORD-000299,CUST-02879,2024-12-12,PayPal,Overnight,West,Mobile App,Completed
+ORD-000300,CUST-01111,2025-07-09,PayPal,Overnight,South,Marketplace,Completed
+ORD-000301,CUST-02093,2025-10-27,Apple Pay,Express,West,Mobile App,Completed
+ORD-000302,CUST-05209,2025-12-11,Credit Card,Overnight,South,Marketplace,Completed
+ORD-000303,CUST-02049,2025-11-01,Debit Card,Overnight,South,Direct Web,Completed
+ORD-000304,CUST-01877,2025-05-30,Apple Pay,Overnight,East,Direct Web,Returned
+ORD-000305,CUST-00195,2025-03-15,Debit Card,Standard,South,Mobile App,Completed
+ORD-000306,CUST-04972,2025-09-25,Credit Card,Express,West,Mobile App,Completed
+ORD-000307,CUST-01059,2025-12-22,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000308,CUST-00152,2025-11-25,Apple Pay,Express,East,Direct Web,Completed
+ORD-000309,CUST-01719,2024-05-30,Debit Card,Express,West,Direct Web,Completed
+ORD-000310,CUST-05060,2024-11-23,Credit Card,Express,Central,Direct Web,Completed
+ORD-000311,CUST-03059,2024-10-31,PayPal,Standard,South,Direct Web,Completed
+ORD-000312,CUST-00331,2024-08-14,Credit Card,Express,South,Marketplace,Cancelled
+ORD-000313,CUST-00610,2024-12-31,Debit Card,Standard,South,Marketplace,Completed
+ORD-000314,CUST-04223,2025-04-17,Debit Card,Express,South,Direct Web,Completed
+ORD-000315,CUST-01833,2025-06-17,Credit Card,Express,South,Direct Web,Completed
+ORD-000316,CUST-05108,2025-12-15,Debit Card,Overnight,East,Direct Web,Completed
+ORD-000317,CUST-03966,2025-12-10,Debit Card,Overnight,Central,Mobile App,Completed
+ORD-000318,CUST-01705,2025-05-20,Apple Pay,Express,East,Direct Web,Completed
+ORD-000319,CUST-03410,2025-08-04,Apple Pay,Express,South,Mobile App,Completed
+ORD-000320,CUST-02661,2025-10-06,Debit Card,Express,South,Mobile App,Completed
+ORD-000321,CUST-05432,2025-11-30,Apple Pay,Overnight,South,Marketplace,Completed
+ORD-000322,CUST-02396,2025-11-21,PayPal,Overnight,Central,Mobile App,Completed
+ORD-000323,CUST-01412,2024-12-26,Credit Card,Standard,West,Direct Web,Completed
+ORD-000324,CUST-01883,2024-11-30,Apple Pay,Standard,West,Marketplace,Completed
+ORD-000325,CUST-00090,2025-11-26,Apple Pay,Standard,South,Mobile App,Completed
+ORD-000326,CUST-01932,2025-06-05,Apple Pay,Overnight,East,Marketplace,Completed
+ORD-000327,CUST-00380,2025-04-07,Debit Card,Express,South,Mobile App,Completed
+ORD-000328,CUST-04891,2025-11-24,Apple Pay,Express,West,Mobile App,Completed
+ORD-000329,CUST-05213,2025-12-31,Debit Card,Overnight,East,Direct Web,Completed
+ORD-000330,CUST-02012,2024-10-30,Debit Card,Standard,Central,Direct Web,Completed
+ORD-000331,CUST-04737,2025-12-31,Apple Pay,Overnight,East,Direct Web,Completed
+ORD-000332,CUST-03512,2025-12-08,Apple Pay,Express,South,Mobile App,Completed
+ORD-000333,CUST-04315,2025-03-09,Credit Card,Overnight,East,Marketplace,Completed
+ORD-000334,CUST-03171,2025-12-17,Debit Card,Express,East,Mobile App,Completed
+ORD-000335,CUST-03826,2025-05-27,Apple Pay,Standard,South,Mobile App,Completed
+ORD-000336,CUST-01806,2024-11-09,Credit Card,Standard,South,Mobile App,Completed
+ORD-000337,CUST-01229,2025-12-17,Credit Card,Express,West,Marketplace,Completed
+ORD-000338,CUST-00210,2025-08-17,PayPal,Express,West,Direct Web,Completed
+ORD-000339,CUST-01654,2025-06-10,Apple Pay,Overnight,West,Mobile App,Returned
+ORD-000340,CUST-02979,2024-11-03,Credit Card,Overnight,Central,Marketplace,Completed
+ORD-000341,CUST-00856,2024-09-27,PayPal,Express,West,Mobile App,Completed
+ORD-000342,CUST-02797,2024-11-07,Apple Pay,Overnight,West,Direct Web,Returned
+ORD-000343,CUST-05197,2025-11-07,PayPal,Overnight,South,Marketplace,Completed
+ORD-000344,CUST-00304,2025-07-24,PayPal,Overnight,West,Marketplace,Completed
+ORD-000345,CUST-01754,2025-05-23,Credit Card,Overnight,South,Mobile App,Completed
+ORD-000346,CUST-01477,2025-09-16,PayPal,Express,Central,Mobile App,Completed
+ORD-000347,CUST-04269,2025-12-11,Debit Card,Standard,Central,Direct Web,Completed
+ORD-000348,CUST-01362,2025-07-05,Credit Card,Overnight,West,Direct Web,Completed
+ORD-000349,CUST-02565,2025-12-04,Apple Pay,Overnight,West,Marketplace,Completed
+ORD-000350,CUST-04962,2024-11-12,PayPal,Standard,West,Mobile App,Completed
+ORD-000351,CUST-00691,2025-03-01,Credit Card,Overnight,West,Mobile App,Completed
+ORD-000352,CUST-00552,2024-11-27,Apple Pay,Standard,East,Marketplace,Completed
+ORD-000353,CUST-00767,2025-11-22,PayPal,Express,South,Marketplace,Completed
+ORD-000354,CUST-05209,2025-12-31,PayPal,Overnight,South,Marketplace,Completed
+ORD-000355,CUST-02037,2025-06-04,PayPal,Standard,West,Direct Web,Completed
+ORD-000356,CUST-04724,2025-06-25,Credit Card,Standard,West,Marketplace,Completed
+ORD-000357,CUST-03832,2025-09-20,Apple Pay,Overnight,South,Marketplace,Completed
+ORD-000358,CUST-01055,2024-12-04,PayPal,Express,South,Mobile App,Cancelled
+ORD-000359,CUST-00388,2025-10-14,Apple Pay,Overnight,South,Mobile App,Completed
+ORD-000360,CUST-01324,2024-12-23,Apple Pay,Standard,West,Marketplace,Returned
+ORD-000361,CUST-00625,2025-11-28,PayPal,Overnight,South,Mobile App,Completed
+ORD-000362,CUST-02750,2025-04-15,Credit Card,Overnight,West,Direct Web,Completed
+ORD-000363,CUST-03136,2025-06-30,Apple Pay,Standard,Central,Marketplace,Completed
+ORD-000364,CUST-00995,2025-11-19,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000365,CUST-00660,2024-06-23,Credit Card,Overnight,West,Marketplace,Completed
+ORD-000366,CUST-03927,2024-11-10,Debit Card,Standard,South,Mobile App,Completed
+ORD-000367,CUST-01645,2025-04-17,PayPal,Overnight,West,Marketplace,Completed
+ORD-000368,CUST-02477,2025-11-29,Debit Card,Express,West,Mobile App,Completed
+ORD-000369,CUST-03468,2025-10-14,Apple Pay,Express,West,Mobile App,Completed
+ORD-000370,CUST-03958,2024-11-13,Debit Card,Express,West,Direct Web,Completed
+ORD-000371,CUST-01724,2025-07-15,Credit Card,Overnight,West,Marketplace,Completed
+ORD-000372,CUST-01649,2025-12-27,Credit Card,Overnight,East,Direct Web,Completed
+ORD-000373,CUST-04479,2025-03-16,Credit Card,Standard,West,Marketplace,Cancelled
+ORD-000374,CUST-00040,2024-10-12,PayPal,Express,West,Marketplace,Completed
+ORD-000375,CUST-01279,2025-02-27,Apple Pay,Overnight,East,Mobile App,Completed
+ORD-000376,CUST-02976,2025-12-08,PayPal,Express,South,Marketplace,Completed
+ORD-000377,CUST-04066,2024-11-27,Apple Pay,Overnight,South,Direct Web,Completed
+ORD-000378,CUST-02181,2025-01-11,PayPal,Standard,West,Marketplace,Completed
+ORD-000379,CUST-04461,2025-12-11,Apple Pay,Standard,West,Direct Web,Completed
+ORD-000380,CUST-05017,2025-05-03,PayPal,Standard,Central,Marketplace,Completed
+ORD-000381,CUST-03853,2024-12-15,Credit Card,Standard,South,Mobile App,Completed
+ORD-000382,CUST-03116,2025-05-02,PayPal,Standard,West,Direct Web,Completed
+ORD-000383,CUST-02375,2025-07-16,Credit Card,Express,West,Marketplace,Completed
+ORD-000384,CUST-01341,2025-04-20,Apple Pay,Express,South,Mobile App,Completed
+ORD-000385,CUST-00065,2024-09-21,Credit Card,Overnight,East,Marketplace,Completed
+ORD-000386,CUST-00056,2024-06-03,PayPal,Express,South,Direct Web,Completed
+ORD-000387,CUST-01259,2025-06-24,Debit Card,Express,South,Mobile App,Returned
+ORD-000388,CUST-05437,2024-12-30,Credit Card,Standard,Central,Mobile App,Completed
+ORD-000389,CUST-00660,2025-04-03,PayPal,Standard,West,Mobile App,Completed
+ORD-000390,CUST-04735,2025-07-28,Credit Card,Overnight,East,Direct Web,Completed
+ORD-000391,CUST-01577,2025-11-13,PayPal,Overnight,South,Mobile App,Completed
+ORD-000392,CUST-03965,2025-12-06,PayPal,Express,East,Marketplace,Completed
+ORD-000393,CUST-03694,2025-12-06,Apple Pay,Standard,South,Marketplace,Completed
+ORD-000394,CUST-04797,2025-06-09,Credit Card,Standard,West,Mobile App,Completed
+ORD-000395,CUST-02365,2025-06-02,Apple Pay,Express,East,Marketplace,Completed
+ORD-000396,CUST-04503,2024-03-06,Apple Pay,Overnight,West,Direct Web,Completed
+ORD-000397,CUST-05458,2025-05-29,Debit Card,Standard,Central,Marketplace,Completed
+ORD-000398,CUST-02596,2025-11-16,Credit Card,Express,West,Direct Web,Completed
+ORD-000399,CUST-01180,2025-10-11,Credit Card,Express,South,Direct Web,Returned
+ORD-000400,CUST-00694,2025-01-27,Apple Pay,Express,West,Mobile App,Completed

@@ -1,0 +1,35 @@
+product_id,product_name,category,subcategory,brand,supplier,cost_price,selling_price,launch_date
+PROD-001,Wireless Noise-Canceling Headphones,Electronics,Audio,UrbanStyle,Apex Logistics,120,249.99,2023-01-13
+PROD-002,Bluetooth Portable Speaker,Electronics,Audio,UrbanStyle,Nordic Craft,35,79.99,2023-05-06
+PROD-003,True Wireless Earbuds,APPAREL,Audio,AuraTech,GlobalTech Supply,45,99.99,2023-02-22
+PROD-004,Smart Fitness Watch v2,Electronics,Wearables,UrbanStyle,Horizon Distribution,80,179.99,2023-02-14
+PROD-005,Heart Rate Tracking Band,Electronics,Wearables,PeakForm,Veritas Imports,30,59.99,2023-01-17
+PROD-006,Ultra-Slim 15-inch Laptop,Electronics,Computers,Nexora Core,Apex Logistics,650,999.99,2023-04-22
+PROD-007,Ergonomic Mechanical Keyboard,Electronics,Computers,AuraTech,Horizon Distribution,50,119.99,2023-01-14
+PROD-008,4K Ultra HD Monitor,Electronics,Computers,PeakForm,GlobalTech Supply,220,399.99,2023-10-07
+PROD-009,Precision Wireless Mouse,Electronics,Computers,Lumina,GlobalTech Supply,20,49.99,2023-08-18
+PROD-010,Performance Tech Fleece Hoodie,Apparel,Men's,PeakForm,Nordic Craft,22,59.99,2023-01-04
+PROD-011,Classic Fit Stretch Denim,Apparel,Men's,AuraTech,Veritas Imports,25,69.99,2023-06-24
+PROD-012,Breathable Athletic Polo,electronics,Men's,Vanguard,GlobalTech Supply,15,39.99,2023-04-21
+PROD-013,High-Waisted Seamless Leggings,Apparel,Women's,Vanguard,Apex Logistics,14,49.99,2023-02-17
+PROD-014,Water-Resistant Winter Parka,Apparel,Women's,Lumina,Apex Logistics,70,189.99,2023-07-03
+PROD-015,Silk Blend Wrap Dress,electronics,Women's,Vanguard,Horizon Distribution,40,109.99,2023-05-16
+PROD-016,Genuine Leather Bifold Wallet,electronics,Accessories,Nexora Core,Veritas Imports,12,34.99,2023-10-02
+PROD-017,Polarized UV Sunglasses,electronics,Accessories,Nexora Core,Veritas Imports,18,45.0,2023-02-10
+PROD-018,10-Piece Nonstick Cookware Set,APPAREL,Cookware,PeakForm,Nordic Craft,90,199.99,2023-07-05
+PROD-019,Stainless Steel Espresso Maker,Home & Kitchen,Cookware,PeakForm,GlobalTech Supply,45,119.99,2023-02-05
+PROD-020,Chef Grade Japanese Knife Set,electronics,Cookware,Nexora Core,GlobalTech Supply,60,149.99,2023-05-29
+PROD-021,Handmade Ceramic Vase,APPAREL,Decor,Nexora Core,GlobalTech Supply,15,39.99,2023-02-21
+PROD-022,Dimmable Smart Bedside Lamp,electronics,Decor,Lumina,Nordic Craft,22,54.99,2023-08-21
+PROD-023,Digital Air Fryer Oven 6Qt,APPAREL,Appliances,UrbanStyle,Nordic Craft,55,129.99,2023-03-25
+PROD-024,Robotic Vacuum Cleaner,Home & Kitchen,Appliances,Vanguard,Nordic Craft,160,329.99,2023-04-18
+PROD-025,Hyaluronic Acid Serum 50ml,APPAREL,Skincare,UrbanStyle,Nordic Craft,8,29.99,2023-02-06
+PROD-026,Anti-Aging Night Cream,APPAREL,Skincare,PeakForm,GlobalTech Supply,14,49.99,2023-10-01
+PROD-027,Organic Botanical Cleanser,Beauty & Care,Skincare,UrbanStyle,GlobalTech Supply,7,24.99,2023-03-25
+PROD-028,Ionic Hair Dryer Pro,APPAREL,Haircare,Lumina,Veritas Imports,35,89.99,2023-05-19
+PROD-029,Argan Oil Hair Mask,Beauty & Care,Haircare,UrbanStyle,Horizon Distribution,6,22.99,2023-04-23
+PROD-030,Adjustable Dumbbell Set 50lbs,Sports & Outdoors,Fitness,UrbanStyle,Nordic Craft,110,249.99,2023-01-29
+PROD-031,Non-Slip Yoga Mat 6mm,Sports & Outdoors,Fitness,AuraTech,Apex Logistics,10,29.99,2023-06-11
+PROD-032,Resistance Bands Kit,Sports & Outdoors,Fitness,Lumina,Nordic Craft,8,19.99,2023-02-03
+PROD-033,Waterproof 4-Person Camping Tent,electronics,Camping,AuraTech,Horizon Distribution,75,169.99,2023-06-11
+PROD-034,Thermal Insulation Sleeping Bag,APPAREL,Camping,AuraTech,Veritas Imports,30,69.99,2023-07-22

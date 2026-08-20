@@ -1,0 +1,201 @@
+customer_id,customer_name,gender,age,city,state,region,signup_date,acquisition_channel,customer_type
+CUST-00001,Linda Moore,Non-Binary,34.0,Phoenix,AZ,West,2025-04-14,Google Ads,Premium
+CUST-00002,Barbara Davis,Male,50.0,Seattle,WA,West,2025-08-21,Affiliate,Standard
+CUST-00003,Margaret Brown,Male,58.0,Los Angeles,CA,West,2025-05-20,Social Media,Premium
+CUST-00004,Karen Williams,Female,42.0,Denver,CO,West,2024-06-12,Social Media,Standard
+CUST-00005,William Moore,Male,61.0,Atlanta,GA,South,2025-09-02,Organic Search,Standard
+CUST-00006,Matthew Rodriguez,Non-Binary,39.0,Minneapolis,MN,Central,2024-04-27,Organic Search,Standard
+CUST-00007,Joseph Smith,Non-Binary,64.0,Philadelphia,PA,East,2024-04-24,Organic Search,Premium
+CUST-00008,Thomas Brown,Non-Binary,37.0,Philadelphia,PA,East,2024-09-26,Email,Standard
+CUST-00009,Barbara Garcia,Non-Binary,67.0,Phoenix,AZ,West,2025-06-03,Social Media,Standard
+CUST-00010,Jessica Smith,Male,41.0,Austin,TX,South,2025-06-27,Social Media,Standard
+CUST-00011,Mark Jackson,Male,23.0,San Diego,CA,West,2024-11-10,Organic Search,Premium
+CUST-00012,Matthew Jones,Male,60.0,Minneapolis,MN,Central,2025-05-12,Affiliate,Standard
+CUST-00013,William Taylor,Non-Binary,45.0,Philadelphia,PA,East,2025-05-01,Email,Standard
+CUST-00014,Daniel Martinez,Female,60.0,San Antonio,TX,South,2024-08-04,Organic Search,Standard
+CUST-00015,Joseph Brown,Male,32.0,Atlanta,GA,South,2025-01-17,Organic Search,Standard
+CUST-00016,Linda Jackson,Male,18.0,Minneapolis,MN,Central,2024-03-06,Organic Search,Standard
+CUST-00017,Linda Williams,Male,39.0,Los Angeles,CA,West,2024-03-13,Google Ads,Standard
+CUST-00018,Nancy Thomas,Male,52.0,Dallas,TX,South,2024-03-13,Google Ads,Standard
+CUST-00019,Linda Thomas,Female,30.0,Miami,FL,South,2024-05-15,Google Ads,Standard
+CUST-00020,Barbara Wilson,Female,47.0,Denver,CO,West,2024-04-06,Google Ads,Premium
+CUST-00021,Mary Gonzalez,Non-Binary,39.0,Houston,TX,South,2024-02-25,Social Media,Standard
+CUST-00022,Sarah Anderson,Male,45.0,San Antonio,TX,South,2024-04-21,Organic Search,Premium
+CUST-00023,Margaret Williams,Female,69.0,San Diego,CA,West,2024-07-06,Google Ads,Premium
+CUST-00024,Anthony Smith,Male,66.0,Minneapolis,MN,Central,2025-07-17,Google Ads,Premium
+CUST-00025,Jessica Miller,Female,21.0,Miami,FL,South,2024-08-30,Google Ads,Premium
+CUST-00026,William Anderson,Female,45.0,Seattle,WA,West,2024-06-17,Email,Standard
+CUST-00027,Robert Miller,Female,31.0,Miami,FL,South,2025-07-23,Organic Search,Standard
+CUST-00028,Mary Hernandez,Male,21.0,Minneapolis,MN,Central,2024-02-29,Google Ads,Standard
+CUST-00029,Jennifer Johnson,Non-Binary,23.0,Atlanta,GA,South,2025-08-21,Social Media,Standard
+CUST-00030,Nancy Davis,Female,25.0,Chicago,IL,Central,2024-07-09,Organic Search,VIP
+CUST-00031,Karen Williams,Female,60.0,Los Angeles,CA,West,2025-08-06,Social Media,Premium
+CUST-00032,Sandra Rodriguez,Male,60.0,Austin,TX,South,2025-08-20,Organic Search,Standard
+CUST-00033,Robert Martinez,Female,38.0,Seattle,WA,West,2024-11-17,Organic Search,Premium
+CUST-00034,John Moore,Male,50.0,Houston,TX,South,2024-03-15,Referral,VIP
+CUST-00035,Mark Williams,Male,41.0,Jacksonville,FL,South,2024-09-28,Affiliate,Premium
+CUST-00036,Daniel Martinez,Non-Binary,69.0,Minneapolis,MN,Central,2024-10-18,Email,Premium
+CUST-00037,Elizabeth Brown,Male,34.0,Minneapolis,MN,Central,2025-06-25,Google Ads,VIP
+CUST-00038,Robert Rodriguez,Female,56.0,Minneapolis,MN,Central,2024-04-28,Organic Search,Standard
+CUST-00039,Nancy Rodriguez,Non-Binary,49.0,San Antonio,TX,South,2024-08-03,Social Media,Standard
+CUST-00040,John Wilson,Female,20.0,Los Angeles,CA,West,2024-09-14,Google Ads,Standard
+CUST-00041,Christopher Rodriguez,Male,65.0,Phoenix,AZ,West,2024-01-04,Organic Search,Standard
+CUST-00042,Sarah Smith,Male,22.0,Denver,CO,West,2025-03-28,Google Ads,Standard
+CUST-00043,Charles Moore,Male,45.0,Jacksonville,FL,South,2024-06-01,Organic Search,Standard
+CUST-00044,Mark Johnson,Female,31.0,Jacksonville,FL,South,2024-05-10,Referral,VIP
+CUST-00045,Matthew Moore,Female,57.0,Jacksonville,FL,South,2024-09-12,Organic Search,Standard
+CUST-00046,Margaret Garcia,Male,44.0,San Diego,CA,West,2024-06-07,Social Media,Standard
+CUST-00047,Betty Wilson,Non-Binary,65.0,Austin,TX,South,2024-01-26,Google Ads,Premium
+CUST-00048,Richard Johnson,Female,32.0,Houston,TX,South,2024-09-11,Google Ads,Premium
+CUST-00049,Barbara Martinez,Male,32.0,Boston,MA,East,2024-07-23,Social Media,Standard
+CUST-00050,David Rodriguez,Male,67.0,Seattle,WA,West,2024-01-25,Organic Search,Standard
+CUST-00051,Richard Moore,Female,19.0,Atlanta,GA,South,2024-10-12,Affiliate,Standard
+CUST-00052,Jennifer Jackson,Female,20.0,Dallas,TX,South,2024-04-28,Email,Standard
+CUST-00053,Lisa Hernandez,Female,56.0,Jacksonville,FL,South,2024-04-21,Referral,Standard
+CUST-00054,William Johnson,Non-Binary,45.0,San Antonio,TX,South,2025-06-07,Referral,Premium
+CUST-00055,Nancy Miller,Female,45.0,Minneapolis,MN,Central,2024-01-02,Social Media,Standard
+CUST-00056,Karen Hernandez,Non-Binary,25.0,Austin,TX,South,2024-03-12,Referral,Standard
+CUST-00057,David Gonzalez,Non-Binary,36.0,Denver,CO,West,2024-11-03,Organic Search,Standard
+CUST-00058,Nancy Gonzalez,Non-Binary,65.0,Denver,CO,West,2025-07-21,Organic Search,Premium
+CUST-00059,Richard Moore,Male,37.0,San Jose,CA,West,2024-06-27,Organic Search,Standard
+CUST-00060,Joseph Anderson,Female,61.0,Austin,TX,South,2024-10-20,Google Ads,Premium
+CUST-00061,Nancy Williams,Female,50.0,Philadelphia,PA,East,2024-08-06,Google Ads,Standard
+CUST-00062,Nancy Martinez,Male,69.0,San Diego,CA,West,2024-12-09,Organic Search,Premium
+CUST-00063,Linda Thomas,Non-Binary,67.0,Los Angeles,CA,West,2024-07-22,Email,Premium
+CUST-00064,Daniel Gonzalez,Female,43.0,San Antonio,TX,South,2024-03-15,Google Ads,Standard
+CUST-00065,Mark Brown,Female,32.0,New York,NY,East,2024-09-06,Google Ads,Premium
+CUST-00066,Joseph Johnson,Non-Binary,33.0,Atlanta,GA,South,2024-06-29,Social Media,Standard
+CUST-00067,Nancy Taylor,Non-Binary,56.0,Boston,MA,East,2024-05-04,Organic Search,Standard
+CUST-00068,Karen Taylor,Female,53.0,Boston,MA,East,2024-11-20,Email,Standard
+CUST-00069,Joseph Rodriguez,Male,58.0,Miami,FL,South,2025-04-01,Organic Search,Standard
+CUST-00070,Jessica Davis,Female,46.0,Atlanta,GA,South,2024-10-10,Affiliate,Standard
+CUST-00071,William Hernandez,Female,52.0,San Diego,CA,West,2024-03-20,Email,Standard
+CUST-00072,Richard Jones,Non-Binary,31.0,San Diego,CA,West,2024-03-23,Organic Search,Premium
+CUST-00073,Sarah Anderson,Female,21.0,Austin,TX,South,2024-03-06,Organic Search,Standard
+CUST-00074,Mark Jackson,Non-Binary,19.0,Seattle,WA,West,2024-07-30,Email,Standard
+CUST-00075,Barbara Martinez,Female,44.0,New York,NY,East,2025-08-12,Social Media,Standard
+CUST-00076,Betty Martin,Male,49.0,Minneapolis,MN,Central,2025-07-05,Social Media,Standard
+CUST-00077,James Gonzalez,Female,60.0,Miami,FL,South,2024-08-12,Email,Premium
+CUST-00078,Sandra Jones,Non-Binary,52.0,Boston,MA,East,2025-02-18,Organic Search,Standard
+CUST-00079,John Wilson,Male,47.0,New York,NY,East,2024-01-28,Google Ads,Standard
+CUST-00080,David Miller,Female,38.0,Seattle,WA,West,2024-07-05,Organic Search,VIP
+CUST-00081,William Wilson,Female,23.0,Seattle,WA,West,2024-12-11,Email,Standard
+CUST-00082,Mary Lopez,Male,59.0,Minneapolis,MN,Central,2025-04-26,Social Media,VIP
+CUST-00083,Matthew Smith,Male,30.0,Los Angeles,CA,West,2024-03-11,Google Ads,Standard
+CUST-00084,Robert Thomas,Non-Binary,25.0,San Diego,CA,West,2024-01-21,Organic Search,Standard
+CUST-00085,Daniel Rodriguez,Female,28.0,Boston,MA,East,2025-07-31,Google Ads,Standard
+CUST-00086,Matthew Garcia,Female,24.0,Houston,TX,South,2025-09-12,Google Ads,Standard
+CUST-00087,Charles Gonzalez,Female,63.0,San Jose,CA,West,2025-08-15,Social Media,VIP
+CUST-00088,Patricia Martinez,Non-Binary,56.0,San Diego,CA,West,2024-07-22,Social Media,VIP
+CUST-00089,Barbara Moore,Female,60.0,Los Angeles,CA,West,2024-05-03,Referral,Standard
+CUST-00090,James Wilson,Female,24.0,Austin,TX,South,2025-01-14,Google Ads,VIP
+CUST-00091,Daniel Jones,Female,29.0,Boston,MA,East,2025-03-19,Organic Search,Standard
+CUST-00092,Karen Moore,Female,47.0,Dallas,TX,South,2025-06-18,Social Media,Standard
+CUST-00093,David Davis,Male,35.0,Dallas,TX,South,2025-03-22,Email,Standard
+CUST-00094,Charles Martin,Non-Binary,42.0,Boston,MA,East,2025-04-06,Social Media,Premium
+CUST-00095,Jennifer Thomas,Male,40.0,Austin,TX,South,2024-12-10,Email,VIP
+CUST-00096,Sarah Smith,Non-Binary,30.0,Dallas,TX,South,2024-09-21,Google Ads,Standard
+CUST-00097,Jessica Moore,Male,62.0,Denver,CO,West,2024-03-28,Google Ads,Premium
+CUST-00098,Joseph Smith,Male,36.0,Miami,FL,South,2025-05-02,Google Ads,Standard
+CUST-00099,Elizabeth Jackson,Female,48.0,San Diego,CA,West,2024-08-14,Organic Search,Standard
+CUST-00100,Lisa Moore,Female,40.0,Denver,CO,West,2025-07-20,Organic Search,Standard
+CUST-00101,Linda Brown,Non-Binary,30.0,Dallas,TX,South,2025-04-09,Organic Search,Premium
+CUST-00102,Matthew Garcia,Male,31.0,Minneapolis,MN,Central,2024-11-19,Social Media,Premium
+CUST-00103,Karen Martinez,Male,30.0,Atlanta,GA,South,2025-05-10,Google Ads,Premium
+CUST-00104,Elizabeth Smith,Non-Binary,52.0,Philadelphia,PA,East,2024-10-30,Google Ads,Premium
+CUST-00105,Sarah Martinez,Non-Binary,26.0,Los Angeles,CA,West,2024-05-09,Referral,Premium
+CUST-00106,Charles Martinez,Female,48.0,New York,NY,East,2025-05-17,Organic Search,Premium
+CUST-00107,William Thomas,Male,70.0,Los Angeles,CA,West,2025-03-27,Google Ads,Standard
+CUST-00108,Charles Johnson,Male,27.0,Chicago,IL,Central,2024-03-07,Email,Standard
+CUST-00109,Linda Brown,Non-Binary,66.0,Chicago,IL,Central,2025-07-30,Organic Search,Standard
+CUST-00110,Matthew Taylor,Female,46.0,San Diego,CA,West,2025-03-02,Organic Search,Standard
+CUST-00111,Elizabeth Jackson,Non-Binary,21.0,Denver,CO,West,2025-03-29,Google Ads,Premium
+CUST-00112,Christopher Miller,Female,60.0,San Antonio,TX,South,2024-04-11,Organic Search,Standard
+CUST-00113,Sarah Williams,Male,18.0,Philadelphia,PA,East,2024-03-24,Referral,Premium
+CUST-00114,Elizabeth Johnson,Male,36.0,Miami,FL,South,2025-02-22,Email,Standard
+CUST-00115,John Davis,Female,68.0,Boston,MA,East,2024-10-16,Social Media,Standard
+CUST-00116,Susan Brown,Non-Binary,32.0,San Antonio,TX,South,2025-08-26,Referral,Standard
+CUST-00117,John Johnson,Male,68.0,Phoenix,AZ,West,2024-06-01,Email,Standard
+CUST-00118,Joseph Brown,Female,62.0,San Jose,CA,West,2024-11-10,Organic Search,Standard
+CUST-00119,Thomas Moore,Female,46.0,Dallas,TX,South,2024-11-07,Referral,Standard
+CUST-00120,Lisa Hernandez,Non-Binary,34.0,Denver,CO,West,2024-03-23,Social Media,Standard
+CUST-00121,Matthew Rodriguez,Non-Binary,20.0,New York,NY,East,2024-01-27,Email,Premium
+CUST-00122,Sandra Rodriguez,Male,55.0,Boston,MA,East,2024-06-28,Referral,Standard
+CUST-00123,John Thomas,Female,44.0,Miami,FL,South,2025-03-22,Google Ads,Standard
+CUST-00124,Margaret Garcia,Female,44.0,Houston,TX,South,2024-12-07,Organic Search,Standard
+CUST-00125,Anthony Moore,Male,47.0,Seattle,WA,West,2025-05-22,Organic Search,Premium
+CUST-00126,Patricia Gonzalez,Non-Binary,70.0,Austin,TX,South,2024-03-31,Google Ads,Standard
+CUST-00127,Joseph Wilson,Male,30.0,Minneapolis,MN,Central,2024-01-02,Email,Standard
+CUST-00128,Christopher Anderson,Male,31.0,Miami,FL,South,2025-06-14,Email,Standard
+CUST-00129,Joseph Thomas,Male,19.0,San Jose,CA,West,2024-09-30,Organic Search,Standard
+CUST-00130,Sarah Smith,Non-Binary,44.0,San Jose,CA,West,2024-09-02,Google Ads,Standard
+CUST-00131,Joseph Brown,Non-Binary,27.0,Houston,TX,South,2024-04-05,Google Ads,Premium
+CUST-00132,Thomas Rodriguez,Female,48.0,San Jose,CA,West,2025-05-25,Organic Search,Standard
+CUST-00133,Robert Gonzalez,Male,56.0,Minneapolis,MN,Central,2025-04-28,Organic Search,Premium
+CUST-00134,Margaret Williams,Female,67.0,Phoenix,AZ,West,2025-06-04,Google Ads,Standard
+CUST-00135,William Smith,Female,64.0,Atlanta,GA,South,2025-02-28,Referral,Standard
+CUST-00136,Margaret Jones,Female,52.0,Miami,FL,South,2024-11-01,Google Ads,Standard
+CUST-00137,Matthew Moore,Female,,Minneapolis,MN,Central,2025-05-10,Google Ads,Standard
+CUST-00138,Charles Gonzalez,Male,67.0,San Diego,CA,West,2024-11-25,Social Media,Standard
+CUST-00139,Daniel Gonzalez,Female,60.0,Miami,FL,South,2025-02-24,Google Ads,VIP
+CUST-00140,Robert Taylor,Non-Binary,39.0,Los Angeles,CA,West,2024-06-04,Affiliate,Standard
+CUST-00141,Patricia Taylor,Female,18.0,Boston,MA,East,2024-04-12,Affiliate,Standard
+CUST-00142,John Thomas,Female,39.0,Phoenix,AZ,West,2024-05-27,Organic Search,Standard
+CUST-00143,Margaret Moore,Female,38.0,Austin,TX,South,2025-02-11,Google Ads,Standard
+CUST-00144,Karen Williams,Male,58.0,Los Angeles,CA,West,2025-05-14,Google Ads,Standard
+CUST-00145,Susan Brown,Non-Binary,63.0,Chicago,IL,Central,2024-10-21,Google Ads,Standard
+CUST-00146,Mark Smith,Male,38.0,San Jose,CA,West,2024-04-12,Organic Search,Standard
+CUST-00147,Susan Jones,Male,51.0,Jacksonville,FL,South,2024-02-27,Social Media,Premium
+CUST-00148,Jennifer Garcia,Male,57.0,Philadelphia,PA,East,2025-02-25,Google Ads,Standard
+CUST-00149,Jessica Jackson,Male,32.0,San Diego,CA,West,2025-01-26,Organic Search,Standard
+CUST-00150,William Smith,Female,36.0,Boston,MA,East,2025-04-17,Organic Search,Standard
+CUST-00151,Barbara Jackson,Female,58.0,Boston,MA,East,2025-07-13,Referral,Premium
+CUST-00152,Margaret Martinez,Male,42.0,Boston,MA,East,2025-03-10,Organic Search,Standard
+CUST-00153,Charles Lopez,Non-Binary,36.0,Seattle,WA,West,2025-05-09,Organic Search,Premium
+CUST-00154,William Smith,Non-Binary,61.0,Seattle,WA,West,2024-10-29,Google Ads,VIP
+CUST-00155,Anthony Martinez,Male,56.0,Miami,FL,South,2024-02-20,Affiliate,Standard
+CUST-00156,Karen Rodriguez,Non-Binary,66.0,San Antonio,TX,South,2024-12-26,Organic Search,Premium
+CUST-00157,Elizabeth Anderson,Male,55.0,Los Angeles,CA,West,2024-05-20,Social Media,Standard
+CUST-00158,Sandra Martinez,Female,65.0,Chicago,IL,Central,2025-01-08,Email,Standard
+CUST-00159,Betty Moore,Female,51.0,Phoenix,AZ,West,2025-03-01,Organic Search,Premium
+CUST-00160,William Thomas,Female,65.0,Philadelphia,PA,East,2025-05-28,Social Media,Standard
+CUST-00161,John Jones,Male,61.0,Boston,MA,East,2024-12-12,Google Ads,Standard
+CUST-00162,Barbara Williams,Female,18.0,Minneapolis,MN,Central,2025-02-10,Social Media,Standard
+CUST-00163,Barbara Rodriguez,Non-Binary,42.0,Boston,MA,East,2024-09-27,Social Media,Standard
+CUST-00164,Jessica Smith,Non-Binary,53.0,San Diego,CA,West,2025-01-15,Social Media,Premium
+CUST-00165,Christopher Williams,Non-Binary,70.0,San Diego,CA,West,2024-12-01,Organic Search,Standard
+CUST-00166,Christopher Wilson,Male,26.0,San Jose,CA,West,2025-04-20,Email,Standard
+CUST-00167,Jessica Brown,Male,33.0,San Jose,CA,West,2024-02-16,Google Ads,Standard
+CUST-00168,Barbara Moore,Female,55.0,Boston,MA,East,2025-07-04,Organic Search,Premium
+CUST-00169,Anthony Thomas,Non-Binary,44.0,Houston,TX,South,2024-06-07,Organic Search,Standard
+CUST-00170,Michael Anderson,Female,33.0,Jacksonville,FL,South,2024-10-13,Social Media,VIP
+CUST-00171,Sarah Lopez,Male,43.0,Jacksonville,FL,South,2025-01-06,Social Media,Premium
+CUST-00172,Margaret Anderson,Male,60.0,Houston,TX,South,2024-10-09,Organic Search,Premium
+CUST-00173,Mary Hernandez,Male,26.0,New York,NY,East,2024-08-05,Google Ads,Standard
+CUST-00174,Michael Jackson,Male,70.0,Minneapolis,MN,Central,2025-08-01,Organic Search,Premium
+CUST-00175,Betty Martin,Male,35.0,Phoenix,AZ,West,2024-08-26,Social Media,Standard
+CUST-00176,William Garcia,Male,60.0,Minneapolis,MN,Central,2024-05-28,Organic Search,Standard
+CUST-00177,Betty Davis,Non-Binary,38.0,Jacksonville,FL,South,2024-01-27,Social Media,Premium
+CUST-00178,Robert Wilson,Non-Binary,25.0,Los Angeles,CA,West,2024-01-17,Google Ads,Premium
+CUST-00179,Thomas Jackson,Male,46.0,Jacksonville,FL,South,2024-03-06,Referral,Standard
+CUST-00180,Lisa Taylor,Female,47.0,Los Angeles,CA,West,2025-05-30,Organic Search,Premium
+CUST-00181,Margaret Gonzalez,Female,61.0,Miami,FL,South,2024-02-01,Google Ads,VIP
+CUST-00182,John Williams,Female,56.0,Boston,MA,East,2024-04-20,Organic Search,Standard
+CUST-00183,Karen Jackson,Non-Binary,63.0,Dallas,TX,South,2024-05-31,Referral,VIP
+CUST-00184,Elizabeth Anderson,Non-Binary,56.0,Atlanta,GA,South,2024-11-28,Referral,Standard
+CUST-00185,Margaret Moore,Non-Binary,31.0,Houston,TX,South,2025-03-16,Organic Search,Premium
+CUST-00186,Susan Hernandez,Female,43.0,San Diego,CA,West,2025-03-16,Social Media,Standard
+CUST-00187,Susan Hernandez,Non-Binary,34.0,Austin,TX,South,2025-03-01,Email,Standard
+CUST-00188,John Williams,Male,23.0,Miami,FL,South,2025-01-18,Social Media,Standard
+CUST-00189,Betty Jones,Non-Binary,21.0,Jacksonville,FL,South,2025-03-18,Google Ads,Premium
+CUST-00190,David Brown,Female,40.0,Minneapolis,MN,Central,2025-08-23,Organic Search,Standard
+CUST-00191,Elizabeth Martin,Female,40.0,Los Angeles,CA,West,2025-03-09,Organic Search,Standard
+CUST-00192,Robert Thomas,Male,24.0,San Antonio,TX,South,2024-04-16,Referral,Standard
+CUST-00193,Patricia Rodriguez,Non-Binary,32.0,Jacksonville,FL,South,2024-12-24,Referral,Standard
+CUST-00194,James Martin,Non-Binary,62.0,Minneapolis,MN,Central,2025-03-15,Social Media,Standard
+CUST-00195,Daniel Martinez,Female,40.0,Dallas,TX,South,2024-09-30,Google Ads,VIP
+CUST-00196,Charles Gonzalez,Male,27.0,Phoenix,AZ,West,2024-01-07,Google Ads,Premium
+CUST-00197,Michael Gonzalez,Female,47.0,Atlanta,GA,South,2024-02-01,Social Media,Premium
+CUST-00198,Lisa Hernandez,Non-Binary,56.0,San Jose,CA,West,2024-12-15,Referral,Premium
+CUST-00199,Jennifer Martin,Male,61.0,Phoenix,AZ,West,2024-03-27,Referral,Standard
+CUST-00200,Jessica Martin,Female,44.0,Denver,CO,West,2024-03-24,Email,Premium

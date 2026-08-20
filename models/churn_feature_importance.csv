@@ -1,0 +1,23 @@
+feature,importance
+order_frequency,0.5003272389027763
+average_days_between_orders,0.2773511590149587
+profit_margin,0.06877412895540182
+customer_profit,0.055097647950822934
+customer_tenure_days,0.04441886743096617
+average_order_value,0.016106405217720048
+customer_revenue,0.01435330370292847
+return_rate,0.010463168195523268
+category_count,0.0037781746068272217
+age,0.003344016177890853
+region_West,0.001218103385149346
+acquisition_channel_Organic Search,0.0010262455806279687
+acquisition_channel_Google Ads,0.0008475971547502669
+region_South,0.0008226011694426182
+region_East,0.0007508932818124937
+gender_Non-Binary,0.0003149902890878412
+acquisition_channel_Email,0.00030851011761758257
+gender_Male,0.0002839826480790572
+customer_type_VIP,0.00018120883339393178
+customer_type_Standard,0.00015027893565280944
+acquisition_channel_Social Media,8.147844857033612e-05
+acquisition_channel_Referral,0.0
